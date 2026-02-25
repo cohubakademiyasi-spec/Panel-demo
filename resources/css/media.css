@@ -1,0 +1,185 @@
+#menu_btn2{
+    display: none;
+}
+
+@media (max-width: 1289px) {
+    .selling_main{
+        padding: 30px 0 !important;
+    }
+}
+
+@media (max-width: 991px) {
+    #menu_btn2{
+        display: block !important;
+    }
+    #menu_btn{
+        display: none !important;
+    }
+    .navbar-brand-box{
+        display: none;
+    }
+
+    .selling_main{
+        align-items: flex-start;
+        flex-wrap: wrap;
+        height: 164px;
+        padding: 10px 0 !important;
+    }
+    .main_list{
+        align-items: flex-start;
+        height: auto;
+    }
+    .main_list li{
+        font-size: 14px !important;
+    }
+
+    .selling_left_table {
+        padding-bottom: 164px !important;
+    }
+    .selling_item_list{
+        padding-bottom: 164px !important;
+
+    }
+
+}
+
+/*.selling_md_flex*/
+@media (max-width: 767px) {
+
+    .selling_item_list{
+        background-color: #484443;
+    }
+
+    .selling_left_box{
+       width: 100% !important;
+    }
+
+    .selling_box{
+        overflow: auto;
+    }
+    .selling_search_box{
+        position: fixed;
+        top: 0;
+        width: 100%;
+    }
+    .selling_item_list {
+        height: 10px !important;
+    }
+    .selling_bottom_text{
+        font-size: 13px !important;
+    }
+    .selling_item_box .selling_card_box {
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+    } 
+    .selling_item_box  .waves-effect{
+        width: 100%;
+        padding: 3px 0 !important;
+    }
+    .selling_card_box .text-center{
+        text-align: start !important;
+    }
+    .selling_card_box{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        padding-left: 10px;
+        gap: 10px;
+        padding-right: 62px;
+    }
+    .selling_qty {
+        display: flex;
+        justify-content: flex-end;
+        min-width: 70px;
+        width: auto !important;
+        border-radius: 0;
+        height: 100%;
+        position: absolute;
+        right: 0;
+    }
+    .selling_item_box{
+        width: 100%;
+    }
+    .selling_card_img{
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+    }
+}
+
+@media (max-width: 600px) {
+    .page-content{
+        padding: 43px 0px;
+    }
+    .main_list{
+        align-items: flex-start;
+        height: auto;
+        padding: 0 1.5px;
+    }
+    .main_list{
+        align-items: flex-start;
+        justify-content: flex-start;
+        height: auto;
+        flex-direction: column;
+        gap: 0;
+    }
+    .selling_exit_btn{
+        position: absolute;
+        right: 0;
+    }
+    .selling_customers_btn{
+        padding-right: 65px;
+    }
+    .selling_exit_btn{
+        z-index: 10;
+        width: 80px;
+    }
+}
+
+@media (max-width: 575px) {
+    .register_btn_box{
+        display: flex;
+    }
+    .register_btn{
+        padding: 5px 6px !important;
+        font-size: 12px;
+    }
+    .print_td_left{
+        width: 50%;
+    }
+    .print_td_right{
+        width: 50%;
+        text-align: end;
+    }
+    .selling_input{
+        width: 100%;
+    }
+    /* .selling_item_box div{
+        max-width: 146px;
+    } */
+    /* .selling_item_box{
+        justify-content: center;
+    }
+    .selling_cart_title{
+        font-size: 9px !important;
+    }
+    .selling_cart_desc{
+        font-size: 5px !important;
+    }
+    .selling_card_img {
+        height: 86px;
+    } */
+}
+
+@media (max-width: 575px) {
+    .selling_card_box .text-center{
+        width: 100px;
+    }
+    .amount_due{
+        max-width: 160px;
+    }
+    .selling_main {
+        overflow: scroll;
+    }
+}

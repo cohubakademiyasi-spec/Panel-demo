@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    scroll-behavior: auto !important;
+}
+
+html{
+    scroll-behavior: auto !important;
+}
+
+
+.data_box{
+    position: relative;
+    min-height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    /* background-image: linear-gradient(#222736a6, #22273696), url(http://127.0.0.1:8000/Photos/loader.jpg) !important; */
+}
+
+.loader_bg_box{
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-image: linear-gradient(#222736a6, #22273696), url(http://pharmaplus.uz/Photos/loader.jpg) !important;
+}
+
+.rounded-circle{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.table_image{
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.search_input{
+    margin-right: 10px;
+}
+
+.right_bar_icon {
+    background-color: #556ee6 !important;
+}
+.right_bar_icon:hover {
+    background-color: #556ee6 !important;
+}
+
+.site_footer{
+    width: 100%;
+    height: 60px;
+    /*background: black;*/
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.site_footer p{
+    margin: 0;
+}
+.page-content{
+    padding-top: 69px;
+    padding-bottom: 0px;
+}
+.search_medicines_img{
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+
+.search_p{
+    margin: 0;
+}
+
+.search_p_2{
+    margin: 0;
+    font-size: 10px;
+}
+
+.selling_btn:nth-child(2){
+    color: white;
+    background-color: #e84c08;
+}
+.selling_btn:nth-child(3){
+    color: white;
+    background-color: #32b00e;
+    border-color: #32b00e;
+    outline: #32b00e;
+}
+
+.selling_btn:nth-child(2):hover{
+    background-color: #e84c08;
+}
+
+
+.lang_block{
+    width: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+
+
+.lang_block .lang{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #2a3042;
+    cursor: pointer;
+    border-radius: 10px;
+    border: 1px solid #556de600 ;
+}
+
+.lang_block .lang:hover{
+    border: 1px solid #55e661 ;
+}
+
+.lang_block .lang .img{
+    width: 60px;
+    height: 40px;
+    background-color: aqua;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.lang_block p{
+    margin: 0;
+}
+.langActive{
+    border: 1px solid #556ee6 !important;
+}
+
+/* .register_box{
+    position: absolute;
+    bottom: 0;
+    background-color: rgba(0, 255, 255, 0.205);
+    width: 100%;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     
+} */
+
+.help_btn{
+    position: fixed;
+    width: 50px;
+    height: 50px;
+    background-color: #141313;
+    border-radius: 50%;
+    bottom: 30px;
+    right: 30px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    cursor: pointer;
+    color: white;
+}
+
+.help_btn .list_box{
+    position: absolute;
+    width: 300px;
+    top: -198px;
+    left: -235px;
+    background-color: #262b3c;
+    border: 2px solid rgba(0, 163, 238, 0.466);
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.help_btn_box{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-color: #31b00e00;
+    z-index: 2;
+}
+.selling_customers_btn {
+    z-index: 9; 
+}

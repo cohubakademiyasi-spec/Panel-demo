@@ -1,0 +1,95 @@
+
+@import "status.css";
+@import "selling.css";
+@import "global.css";
+@import "media.css";
+a{
+    cursor: pointer;
+}
+
+.container-fluid {
+    width: 100% !important;
+}
+
+.create_btn{
+    width: auto;
+    margin: 10px 10px 0px;
+}
+.setting_btn{
+    padding: 2px 6px;
+}
+.search-item{
+    padding: 3px;
+}
+.search-item:hover{
+    background: rgba(112, 0, 248, 0.68);
+}
+.search_item_active{
+    background: rgb(2, 120, 6);
+}
+
+.loader_box{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    /* background: #222736; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+ 
+}
+
+.loader_bg_box{
+   /* Photos */
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-image: linear-gradient(#222736a6, #22273696), url(http://pharmaplus.uz/Photos/loader.jpg) !important;
+
+}
+
+
+.laoder_block{
+    width: 100px;
+    height: 100px;
+    /* background: #1f7556; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.page-topbar{
+    z-index: 100 !important;
+}
+
+
+#header-lang-img{
+    margin-bottom: 3px;
+}
+
+.menu_list_btn:after{
+    display: none !important;
+}
+
+
+.modal_loader{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.16);
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.table_image{
+    cursor: pointer ;
+}
+.selling_error{
+    background-color: #f46a6a !important;
+}
